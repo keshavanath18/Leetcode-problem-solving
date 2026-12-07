@@ -3,7 +3,7 @@ class Solution {
         int tt = 0;
     for (int i=0;i<hamsters.length();i++) {
         if (hamsters.charAt(i)=='H') {
-            if(i+1<hamsters.length()&&hamsters.charAt(i+1)=='.'){
+            if(i+1<hamsters.length() && hamsters.charAt(i+1)=='.'){
                 tt++;
                 i+=2;
             }
