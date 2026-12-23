@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0011-container-with-most-water) |
 | [0053-maximum-subarray](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0053-maximum-subarray) |
 | [0128-longest-consecutive-sequence](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0128-longest-consecutive-sequence) |
 | [0137-single-number-ii](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0137-single-number-ii) |
@@ -261,6 +262,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0011-container-with-most-water) |
 | [0151-reverse-words-in-a-string](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0165-compare-version-numbers) |
 | [0202-happy-number](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0202-happy-number) |
@@ -333,6 +335,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0011-container-with-most-water) |
 | [0179-largest-number](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0179-largest-number) |
 | [0397-integer-replacement](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0397-integer-replacement) |
 | [0881-boats-to-save-people](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0881-boats-to-save-people) |
