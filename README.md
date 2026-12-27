@@ -152,6 +152,7 @@
 | [3870-count-commas-in-range](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/3894-traffic-signal-color) |
 | [3959-check-good-integer](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/3959-check-good-integer) |
 ## Enumeration
 |  |
@@ -242,6 +243,7 @@
 | [3794-reverse-string-prefix](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/3794-reverse-string-prefix) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -252,6 +254,7 @@
 | [2810-faulty-keyboard](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/2810-faulty-keyboard) |
 | [3498-reverse-degree-of-a-string](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/3498-reverse-degree-of-a-string) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
+| [3894-traffic-signal-color](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/3894-traffic-signal-color) |
 | [3959-check-good-integer](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/3959-check-good-integer) |
 ## Matrix
 |  |
