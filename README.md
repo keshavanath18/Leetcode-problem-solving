@@ -55,6 +55,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/2319-check-if-matrix-is-x-matrix) |
 | [2367-number-of-arithmetic-triplets](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/2367-number-of-arithmetic-triplets) |
+| [2428-maximum-sum-of-an-hourglass](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2540-minimum-common-value](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/2540-minimum-common-value) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/2798-number-of-employees-who-met-the-target) |
@@ -264,6 +265,7 @@
 | [0463-island-perimeter](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0463-island-perimeter) |
 | [1572-matrix-diagonal-sum](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/1572-matrix-diagonal-sum) |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/2319-check-if-matrix-is-x-matrix) |
+| [2428-maximum-sum-of-an-hourglass](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [3142-check-if-grid-satisfies-conditions](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/3142-check-if-grid-satisfies-conditions) |
 ## Two Pointers
 |  |
@@ -409,6 +411,7 @@
 | [0238-product-of-array-except-self](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0238-product-of-array-except-self) |
 | [0523-continuous-subarray-sum](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0523-continuous-subarray-sum) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [2428-maximum-sum-of-an-hourglass](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/2428-maximum-sum-of-an-hourglass) |
 ## Dynamic Programming
 |  |
 | ------- |
