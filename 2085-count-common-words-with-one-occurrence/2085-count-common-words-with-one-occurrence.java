@@ -10,8 +10,13 @@ class Solution {
             map2.put(words2[i],map2.getOrDefault(words2[i],0)+1);
         }
         for(String i:map1.keySet()){
-            if(map1.get(i)==1 && map2.getOrDefault(i,0)==1){
-                c++;
+            if(map1.get(i)!=1){
+                continue;
+            }
+            if(map2.containsKey(i)){
+                if(map2.get(i)==1){
+                    c++;
+                }
             }
         }
         return c;
