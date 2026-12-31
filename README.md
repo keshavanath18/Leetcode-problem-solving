@@ -499,4 +499,8 @@
 |  |
 | ------- |
 | [0463-island-perimeter](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0463-island-perimeter) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
