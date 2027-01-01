@@ -7,6 +7,7 @@
 | [0011-container-with-most-water](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0011-container-with-most-water) |
 | [0053-maximum-subarray](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0059-spiral-matrix-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0128-longest-consecutive-sequence) |
 | [0137-single-number-ii](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0137-single-number-ii) |
 | [0152-maximum-product-subarray](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0152-maximum-product-subarray) |
@@ -259,6 +260,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0059-spiral-matrix-ii) |
 | [0415-add-strings](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0415-add-strings) |
 | [1929-concatenation-of-array](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/1929-concatenation-of-array) |
 | [2109-adding-spaces-to-a-string](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/2109-adding-spaces-to-a-string) |
@@ -272,6 +274,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0059-spiral-matrix-ii) |
 | [0463-island-perimeter](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0463-island-perimeter) |
 | [1572-matrix-diagonal-sum](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/1572-matrix-diagonal-sum) |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/2319-check-if-matrix-is-x-matrix) |
