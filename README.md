@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0011-container-with-most-water) |
+| [0042-trapping-rain-water](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0059-spiral-matrix-ii) |
@@ -284,6 +285,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0011-container-with-most-water) |
+| [0042-trapping-rain-water](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0042-trapping-rain-water) |
 | [0151-reverse-words-in-a-string](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0165-compare-version-numbers) |
 | [0202-happy-number](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0202-happy-number) |
@@ -343,6 +345,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0042-trapping-rain-water) |
 | [0856-score-of-parentheses](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -351,6 +354,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0042-trapping-rain-water) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -432,6 +436,7 @@
 | ------- |
 | [0010-regular-expression-matching](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0010-regular-expression-matching) |
 | [0032-longest-valid-parentheses](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0152-maximum-product-subarray) |
 | [0233-number-of-digit-one](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0233-number-of-digit-one) |
