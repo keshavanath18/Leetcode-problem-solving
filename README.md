@@ -190,6 +190,7 @@
 | [0069-sqrtx](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0069-sqrtx) |
 | [0162-find-peak-element](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0633-sum-of-square-numbers](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0633-sum-of-square-numbers) |
@@ -503,4 +504,8 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/keshavanath18/Leetcode-problem-solving/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
